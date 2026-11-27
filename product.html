@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f85606" />
+    <title>Sajilo — Everyday shopping, made easy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span>Download the Sajilo app for exclusive deals</span>
+        <div><a href="#benefits">Sell on Sajilo</a><a href="#benefits">Help &amp; support</a><a href="#benefits">Track my order</a></div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-main">
+        <a class="brand" href="#home" aria-label="Sajilo home"><span class="brand-mark">s</span><span>sajilo<span class="brand-dot">.</span></span></a>
+        <form class="search" role="search" id="search-form">
+          <label class="sr-only" for="search-input">Search products</label>
+          <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg></span>
+          <input id="search-input" type="search" placeholder="Search for products, brands and more..." autocomplete="off" />
+          <button type="submit">Search</button>
+        </form>
+        <div class="header-actions">
+          <a class="account-action" href="#account"><span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"></path></svg></span><span>Sign in</span></a>
+          <button class="wishlist-action" id="wishlist-toggle" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 8.8c0 4.5-8.5 10-8.5 10s-8.5-5.5-8.5-10a4.6 4.6 0 0 1 8.5-2.4 4.6 4.6 0 0 1 8.5 2.4Z"></path></svg></span><span class="wishlist-label">Wishlist</span><b id="wishlist-count">0</b></button>
+          <a class="cart-action" href="#products" aria-label="Shopping cart"><span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg></span><span class="cart-label">Cart</span><b id="cart-count">0</b></a>
+        </div>
+      </div>
+      <nav class="category-nav" aria-label="Shop categories">
+        <div class="container category-inner">
+          <a class="category-link active" href="#products" data-category="all">All categories</a>
+          <a class="category-link" href="#products" data-category="fashion">Fashion</a>
+          <a class="category-link" href="#products" data-category="electronics">Electronics</a>
+          <a class="category-link" href="#products" data-category="home">Home &amp; living</a>
+          <a class="category-link" href="#products" data-category="beauty">Beauty</a>
+          <a class="category-link" href="#products" data-category="sports">Sports &amp; outdoors</a>
+          <a class="category-link" href="#products" data-category="groceries">Groceries</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="container hero-section" aria-label="Featured promotion">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="live-dot"></span><span class="hero-eyebrow-text">BEST DEAL ONLINE ON SMART WATCHES</span></span>
+          <h1>SMART<br /><span>WEARABLE.</span></h1>
+          <p>Make every moment count. Find your next everyday essential at a better price.</p>
+          <a class="hero-button" href="#products" data-category="electronics">Shop smart watches <span aria-hidden="true">→</span></a>
+          <div class="hero-note">Up to 50% off · Limited-time offer</div>
+        </div>
+        <div class="hero-art" aria-label="Featured smart watch">
+          <div class="hero-image hero-image-main"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=1000&amp;q=90" alt="Minimal smart watch with a dark strap" /></div>
+          <div class="hero-sale"><span>SMART WATCHES</span><strong>−50%</strong><small>selected styles</small></div>
+          <button class="hero-arrow hero-arrow-left" id="hero-prev" type="button" aria-label="Previous promotion">‹</button><button class="hero-arrow hero-arrow-right" id="hero-next" type="button" aria-label="Next promotion">›</button>
+          <div class="hero-caption"><span>01 / 03</span><span>Find your pace</span></div>
+        </div>
+        <div class="hero-pagination" aria-label="Choose a promotion"><button class="selected" type="button" aria-label="Show promotion 1" aria-pressed="true"></button><button type="button" aria-label="Show promotion 2" aria-pressed="false"></button><button type="button" aria-label="Show promotion 3" aria-pressed="false"></button></div>
+      </section>
+
+      <section class="container benefits" id="benefits" aria-label="Shopping benefits">
+        <div class="benefit"><span class="benefit-icon orange" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h12v11H3zM15 11h4l3 3v4h-7z"></path><circle cx="7.5" cy="19" r="1.7"></circle><circle cx="18.5" cy="19" r="1.7"></circle></svg></span><div><strong>Free delivery</strong><small>On orders over Rs. 1,500</small></div></div>
+        <div class="benefit"><span class="benefit-icon violet" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 11a7.5 7.5 0 0 1 13-5L20 9"></path><path d="M20 4v5h-5M19.5 13a7.5 7.5 0 0 1-13 5L4 15"></path><path d="M4 20v-5h5"></path></svg></span><div><strong>Easy returns</strong><small>7-day return policy</small></div></div>
+        <div class="benefit"><span class="benefit-icon mint" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"></path></svg></span><div><strong>Secure payments</strong><small>Shop with confidence</small></div></div>
+        <div class="benefit"><span class="benefit-icon yellow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.8-8-10a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.2-8 10-8 10Z"></path></svg></span><div><strong>Local favourites</strong><small>Made for everyday life</small></div></div>
+      </section>
+
+      <section class="container category-section">
+        <div class="section-heading"><div><span class="section-kicker">FIND YOUR NEXT FAVOURITE</span><h2>Shop from top categories</h2></div><a class="text-link" href="#products">View all <span>→</span></a></div>
+        <div class="category-cards">
+          <a href="#products" class="category-card cat-fashion" data-category="fashion"><span class="category-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m11 5 5 3 5-3 6 5-4 5-2-2v14H11V13l-2 2-4-5 6-5Z"></path></svg></span><strong>Fashion</strong><small>Style, made personal</small></a>
+          <a href="#products" class="category-card cat-tech" data-category="electronics"><span class="category-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 17v-2a10 10 0 0 1 20 0v2M6 16h4v9H8a2 2 0 0 1-2-2v-7ZM26 16h-4v9h2a2 2 0 0 0 2-2v-7Z"></path></svg></span><strong>Electronics</strong><small>Useful tech, well chosen</small></a>
+          <a href="#products" class="category-card cat-home" data-category="home"><span class="category-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m4 15 12-10 12 10v12H4V15ZM12 27v-8h8v8M10 12h.01M22 12h.01"></path></svg></span><strong>Home &amp; living</strong><small>Bring a little calm home</small></a>
+          <a href="#products" class="category-card cat-beauty" data-category="beauty"><span class="category-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M12 5h8v5l3 3v14H9V13l3-3V5ZM12 10h8M9 17h14"></path></svg></span><strong>Beauty</strong><small>Everyday essentials</small></a>
+          <a href="#products" class="category-card cat-sports" data-category="sports"><span class="category-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"></circle><path d="m16 5 3 7-3 4-7-1-4-5M16 16l7 1 4 6M16 16l-3 11"></path></svg></span><strong>Sports</strong><small>Find your own pace</small></a>
+          <a href="#products" class="category-card cat-grocery" data-category="groceries"><span class="category-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 12h20l-2 15H8L6 12ZM4 8h24M12 8a4 4 0 0 1 8 0M16 16v7M12 18v4M20 18v4"></path></svg></span><strong>Groceries</strong><small>Good things for the table</small></a>
+        </div>
+      </section>
+
+      <section class="container brands-section" aria-labelledby="brands-title">
+        <div class="section-heading"><div><span class="section-kicker">THE NAMES TO KNOW</span><h2 id="brands-title">Top brands, better prices</h2></div><a class="text-link" href="#products">View all <span>→</span></a></div>
+        <div class="brand-deals">
+          <a class="brand-deal brand-deal-dark" href="#products" data-category="electronics"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Wireless headphones" loading="lazy" /><span class="brand-wordmark">SOUNDWAVE</span><strong>Up to 40% off</strong></a>
+          <a class="brand-deal brand-deal-blue" href="#products" data-category="electronics"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Smart watch" loading="lazy" /><span class="brand-wordmark">DAY ONE TECH</span><strong>Made for every day</strong></a>
+          <a class="brand-deal brand-deal-sand" href="#products" data-category="fashion"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Everyday backpack" loading="lazy" /><span class="brand-wordmark">THE DAILY CO.</span><strong>Everyday, considered</strong></a>
+          <a class="brand-deal brand-deal-green" href="#products" data-category="beauty"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Skincare products" loading="lazy" /><span class="brand-wordmark">GLOW THEORY</span><strong>Up to 30% off</strong></a>
+        </div>
+      </section>
+
+      <section class="container daily-section" aria-labelledby="daily-title">
+        <div class="section-heading"><div><span class="section-kicker">FRESH PICKS FOR YOUR HOME</span><h2 id="daily-title">Daily essentials</h2></div><a class="text-link" href="#products" data-category="groceries">View all <span>→</span></a></div>
+        <div class="daily-categories">
+          <a href="#products" data-category="groceries"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=320&amp;q=80" alt="Fresh vegetables" loading="lazy" /><strong>Fresh produce</strong><small>Up to 20% off</small></a>
+          <a href="#products" data-category="groceries"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&amp;fit=crop&amp;w=320&amp;q=80" alt="Seasonal fruit" loading="lazy" /><strong>Seasonal fruits</strong><small>Picked for you</small></a>
+          <a href="#products" data-category="groceries"><img src="https://images.unsplash.com/photo-1607305387299-a3d9611cd469?auto=format&amp;fit=crop&amp;w=320&amp;q=80" alt="Fresh tomatoes" loading="lazy" /><strong>Kitchen staples</strong><small>Everyday value</small></a>
+          <a href="#products" data-category="groceries"><img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&amp;fit=crop&amp;w=320&amp;q=80" alt="Fresh mangoes" loading="lazy" /><strong>Local favourites</strong><small>Good things, close by</small></a>
+          <a href="#products" data-category="groceries"><img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&amp;fit=crop&amp;w=320&amp;q=80" alt="Red apples" loading="lazy" /><strong>Fruit box</strong><small>From Rs. 250</small></a>
+          <a href="#products" data-category="groceries"><img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&amp;fit=crop&amp;w=320&amp;q=80" alt="Fresh bananas" loading="lazy" /><strong>Daily basics</strong><small>Delivered fresh</small></a>
+        </div>
+      </section>
+
+      <section class="deal-band">
+        <div class="container deal-inner"><div class="deal-title"><span class="deal-flash">LIMITED-TIME OFFERS</span><h2>Considered finds. Better prices.</h2><p>Selected pieces, available while stocks last.</p></div><div class="countdown-wrap"><span>ENDS IN</span><div class="countdown" aria-label="Sale countdown"><b id="hours">08</b><i>:</i><b id="minutes">24</b><i>:</i><b id="seconds">36</b></div></div><a href="#products" class="deal-link">Shop the edit <span>→</span></a></div>
+      </section>
+
+      <section class="container products-section" id="products">
+        <div class="section-heading product-heading"><div><span class="section-kicker">EXCLUSIVE OFFERS, UPDATED DAILY</span><h2>Grab the best deals</h2></div><label class="sort-control">Sort by <select id="sort-select" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div>
+        <p class="results-message" id="results-message" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="electronics" data-price="2499" data-name="wireless headphones"><div class="product-image image-lilac"><span class="discount">-38%</span><button class="wishlist" aria-label="Add wireless headphones to wishlist">♡</button><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85" alt="Wireless over-ear headphones" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">SOUNDWAVE</span><h3>Wireless headphones</h3><div class="rating"><span>★ 4.8</span><small>(128)</small></div><div class="price-row"><strong>Rs. 2,499</strong><del>Rs. 3,999</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="fashion" data-price="1890" data-name="everyday tote bag"><div class="product-image image-peach"><span class="discount">-30%</span><button class="wishlist" aria-label="Add everyday tote bag to wishlist">♡</button><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=85" alt="Everyday canvas tote bag" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">THE DAILY CO.</span><h3>Everyday tote bag</h3><div class="rating"><span>★ 4.6</span><small>(84)</small></div><div class="price-row"><strong>Rs. 1,890</strong><del>Rs. 2,700</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="home" data-price="1299" data-name="ceramic pour over set"><div class="product-image image-sage"><span class="discount">-25%</span><button class="wishlist" aria-label="Add ceramic pour-over set to wishlist">♡</button><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85" alt="Ceramic coffee pour-over set" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">SUNDAY STUDIO</span><h3>Ceramic pour-over set</h3><div class="rating"><span>★ 4.9</span><small>(56)</small></div><div class="price-row"><strong>Rs. 1,299</strong><del>Rs. 1,740</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="beauty" data-price="950" data-name="daily glow skincare"><div class="product-image image-yellow"><span class="discount">-20%</span><button class="wishlist" aria-label="Add daily glow skincare to wishlist">♡</button><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85" alt="Daily glow skincare products" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">GLOW THEORY</span><h3>Daily glow skincare set</h3><div class="rating"><span>★ 4.7</span><small>(203)</small></div><div class="price-row"><strong>Rs. 950</strong><del>Rs. 1,190</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="fashion" data-price="2790" data-name="classic everyday sneakers"><div class="product-image image-blue"><span class="discount">-35%</span><button class="wishlist" aria-label="Add classic everyday sneakers to wishlist">♡</button><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85" alt="Classic red everyday sneaker" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">STEP BY STEP</span><h3>Classic everyday sneakers</h3><div class="rating"><span>★ 4.5</span><small>(97)</small></div><div class="price-row"><strong>Rs. 2,790</strong><del>Rs. 4,290</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="electronics" data-price="3490" data-name="smart watch active"><div class="product-image image-pink"><span class="discount">-22%</span><button class="wishlist" aria-label="Add smart watch to wishlist">♡</button><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Minimal smart watch" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">DAY ONE TECH</span><h3>Smart watch Active</h3><div class="rating"><span>★ 4.7</span><small>(112)</small></div><div class="price-row"><strong>Rs. 3,490</strong><del>Rs. 4,490</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="home" data-price="1599" data-name="soft knit throw blanket"><div class="product-image image-cream"><span class="discount">-28%</span><button class="wishlist" aria-label="Add soft knit throw blanket to wishlist">♡</button><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=85" alt="Soft neutral throw blanket in a living room" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">SUNDAY STUDIO</span><h3>Soft knit throw blanket</h3><div class="rating"><span>★ 4.8</span><small>(73)</small></div><div class="price-row"><strong>Rs. 1,599</strong><del>Rs. 2,220</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="sports" data-price="1190" data-name="move more yoga mat"><div class="product-image image-mint"><span class="discount">-24%</span><button class="wishlist" aria-label="Add yoga mat to wishlist">♡</button><img src="https://images.unsplash.com/photo-1592432678016-e910b452f9a2?auto=format&fit=crop&w=700&q=85" alt="Yoga mat ready for a workout" loading="lazy" /><span class="delivery-tag">Free delivery</span></div><div class="product-info"><span class="product-brand">MOVE MORE</span><h3>Move More yoga mat</h3><div class="rating"><span>★ 4.6</span><small>(61)</small></div><div class="price-row"><strong>Rs. 1,190</strong><del>Rs. 1,570</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="groceries" data-price="390" data-name="fresh market vegetables"><div class="product-image image-mint"><span class="discount">-15%</span><button class="wishlist" aria-label="Add fresh market vegetables to wishlist">♡</button><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=85" alt="Fresh vegetables from the market" loading="lazy" /><span class="delivery-tag">Fresh daily</span></div><div class="product-info"><span class="product-brand">SAJILO FRESH</span><h3>Fresh market vegetables</h3><div class="rating"><span>★ 4.8</span><small>(42)</small></div><div class="price-row"><strong>Rs. 390</strong><del>Rs. 460</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="groceries" data-price="520" data-name="seasonal fruit basket"><div class="product-image image-yellow"><span class="discount">-10%</span><button class="wishlist" aria-label="Add seasonal fruit basket to wishlist">♡</button><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=700&q=85" alt="A selection of seasonal fruit" loading="lazy" /><span class="delivery-tag">Fresh daily</span></div><div class="product-info"><span class="product-brand">SAJILO FRESH</span><h3>Seasonal fruit basket</h3><div class="rating"><span>★ 4.9</span><small>(36)</small></div><div class="price-row"><strong>Rs. 520</strong><del>Rs. 580</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="groceries" data-price="280" data-name="farm fresh tomatoes"><div class="product-image image-peach"><span class="discount">-12%</span><button class="wishlist" aria-label="Add farm fresh tomatoes to wishlist">♡</button><img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=700&q=85" alt="Farm fresh tomatoes" loading="lazy" /><span class="delivery-tag">Fresh daily</span></div><div class="product-info"><span class="product-brand">SAJILO FRESH</span><h3>Farm fresh tomatoes</h3><div class="rating"><span>★ 4.7</span><small>(28)</small></div><div class="price-row"><strong>Rs. 280</strong><del>Rs. 320</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+          <article class="product-card" data-category="groceries" data-price="450" data-name="sweet ripe mangoes"><div class="product-image image-yellow"><span class="discount">-18%</span><button class="wishlist" aria-label="Add sweet ripe mangoes to wishlist">♡</button><img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=700&q=85" alt="Ripe mangoes" loading="lazy" /><span class="delivery-tag">Fresh daily</span></div><div class="product-info"><span class="product-brand">SAJILO FRESH</span><h3>Sweet ripe mangoes</h3><div class="rating"><span>★ 4.8</span><small>(51)</small></div><div class="price-row"><strong>Rs. 450</strong><del>Rs. 550</del></div><button class="add-button">Add to cart <span>+</span></button></div></article>
+        </div>
+        <div class="empty-state" id="empty-state" hidden><span class="empty-state-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 11h22l-2 16H7L5 11ZM3 7h26M12 11a4 4 0 0 1 8 0"></path></svg></span><h3>No products found</h3><p>Try another search or category.</p><button id="clear-filters">Show all products</button></div>
+        <div class="view-all"><a href="#products">Browse the full collection</a></div>
+      </section>
+
+      <section class="container newsletter"><div><span class="section-kicker">THE SAJILO EDIT</span><h2>Good things, delivered occasionally.</h2><p>New arrivals, useful ideas and offers worth your time.</p></div><form id="newsletter-form"><label class="sr-only" for="email-input">Your email address</label><input id="email-input" type="email" placeholder="Your email address" required /><button type="submit">Join the list <span>→</span></button><small id="newsletter-message">Thoughtful notes only. Unsubscribe any time.</small></form><div class="newsletter-doodle" aria-hidden="true"></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">s</span><span>sajilo<span class="brand-dot">.</span></span></a><p>Good finds for your everyday life.</p><div class="social-links"><a href="#footer">ig</a><a href="#footer">f</a><a href="#footer">in</a></div></div><div class="container footer-bottom" id="footer"><span>© 2026 Sajilo Marketplace</span><span>Designed for everyday life in Nepal</span><div><a href="#footer">Privacy</a><a href="#footer">Terms</a><a href="#footer">Contact</a></div></div></footer>
+
+    <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+      <form class="checkout-form" id="checkout-form">
+        <button class="dialog-close" id="checkout-close" type="button" aria-label="Close checkout">×</button>
+        <span class="section-kicker">QUICK CHECKOUT</span>
+        <h2 id="checkout-title">Almost yours.</h2>
+        <div class="checkout-item"><span id="checkout-product-name"></span><strong id="checkout-product-price"></strong></div>
+        <label>Full name<input name="name" autocomplete="name" required placeholder="Your name" /></label>
+        <label>Delivery address<textarea name="address" autocomplete="street-address" rows="2" required placeholder="Where should we deliver?" ></textarea></label>
+        <p class="checkout-note">Demo checkout · No payment will be collected.</p>
+        <button class="buy-submit" type="submit">Place demo order <span>→</span></button>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script>
+      const productGrid = document.querySelector('#product-grid');
+      const products = [...productGrid.querySelectorAll('.product-card')];
+      const searchInput = document.querySelector('#search-input');
+      const sortSelect = document.querySelector('#sort-select');
+      const categoryLinks = document.querySelectorAll('.category-link[data-category]');
+      const cartCount = document.querySelector('#cart-count');
+      const wishlistToggle = document.querySelector('#wishlist-toggle');
+      const wishlistCount = document.querySelector('#wishlist-count');
+      const resultsMessage = document.querySelector('#results-message');
+      const emptyState = document.querySelector('#empty-state');
+      const checkoutDialog = document.querySelector('#checkout-dialog');
+      const checkoutForm = document.querySelector('#checkout-form');
+      let activeCategory = 'all';
+      let searchTerm = '';
+      let cartItems = Number(localStorage.getItem('sajilo-cart-count') || 0);
+      let wishlistItems = JSON.parse(localStorage.getItem('sajilo-wishlist') || '[]');
+      if (!Array.isArray(wishlistItems)) wishlistItems = [];
+      let showingWishlist = false;
+      let toastTimer;
+      cartCount.textContent = cartItems;
+
+      products.forEach((product) => {
+        const addButton = product.querySelector('.add-button');
+        const actions = document.createElement('div');
+        actions.className = 'product-actions';
+        addButton.replaceWith(actions);
+        actions.append(addButton);
+        const buyButton = document.createElement('button');
+        buyButton.className = 'buy-button';
+        buyButton.type = 'button';
+        buyButton.textContent = 'Buy now';
+        actions.append(buyButton);
+      });
+
+      const heroSlides = [
+        { eyebrow: 'BEST DEAL ONLINE ON SMART WATCHES', title: 'SMART<br><span>WEARABLE.</span>', description: 'Make every moment count. Find your next everyday essential at a better price.', action: 'Shop smart watches', category: 'electronics', saleLabel: 'SMART WATCHES', sale: '−50%', saleNote: 'selected styles', image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=90', alt: 'Minimal smart watch with a dark strap', caption: 'Find your pace' },
+        { eyebrow: 'EVERYDAY STYLE, AT A BETTER PRICE', title: 'STEP INTO<br><span>YOUR DAY.</span>', description: 'Easy-to-wear pieces, picked for comfort, made to go everywhere.', action: 'Shop fashion', category: 'fashion', saleLabel: 'EVERYDAY STYLE', sale: '−35%', saleNote: 'selected pieces', image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=90', alt: 'Red everyday sneaker in a clean product setting', caption: 'Wear it your way' },
+        { eyebrow: 'A LITTLE MORE CARE, EVERY DAY', title: 'FEEL GOOD.<br><span>LOOK FRESH.</span>', description: 'Simple daily essentials from brands that make your routine feel better.', action: 'Shop beauty', category: 'beauty', saleLabel: 'DAILY BEAUTY', sale: '−30%', saleNote: 'selected essentials', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=90', alt: 'Skincare essentials arranged together', caption: 'Your daily ritual' },
+      ];
+      const heroDots = [...document.querySelectorAll('.hero-pagination button')];
+      let activeHeroSlide = 0;
+      function showHeroSlide(index) {
+        activeHeroSlide = (index + heroSlides.length) % heroSlides.length;
+        const slide = heroSlides[activeHeroSlide];
+        document.querySelector('.hero-eyebrow-text').textContent = slide.eyebrow;
+        document.querySelector('.hero-copy h1').innerHTML = slide.title;
+        document.querySelector('.hero-copy > p').textContent = slide.description;
+        const heroButton = document.querySelector('.hero-button');
+        heroButton.dataset.category = slide.category;
+        heroButton.innerHTML = `${slide.action} <span aria-hidden="true">→</span>`;
+        document.querySelector('.hero-note').textContent = `${slide.sale} off · Limited-time offer`;
+        const heroImage = document.querySelector('.hero-image-main img');
+        heroImage.src = slide.image;
+        heroImage.alt = slide.alt;
+        document.querySelector('.hero-sale > span').textContent = slide.saleLabel;
+        document.querySelector('.hero-sale strong').textContent = slide.sale;
+        document.querySelector('.hero-sale small').textContent = slide.saleNote;
+        document.querySelector('.hero-caption > span:first-child').textContent = `${String(activeHeroSlide + 1).padStart(2, '0')} / 03`;
+        document.querySelector('.hero-caption > span:last-child').textContent = slide.caption;
+        heroDots.forEach((dot, dotIndex) => {
+          const selected = dotIndex === activeHeroSlide;
+          dot.classList.toggle('selected', selected);
+          dot.setAttribute('aria-pressed', String(selected));
+        });
+      }
+      document.querySelector('#hero-prev').addEventListener('click', () => showHeroSlide(activeHeroSlide - 1));
+      document.querySelector('#hero-next').addEventListener('click', () => showHeroSlide(activeHeroSlide + 1));
+      heroDots.forEach((dot, index) => dot.addEventListener('click', () => showHeroSlide(index)));
+
+      function updateWishlistUi() {
+        wishlistCount.textContent = wishlistItems.length;
+        wishlistToggle.setAttribute('aria-pressed', String(showingWishlist));
+        wishlistToggle.querySelector('.wishlist-label').textContent = showingWishlist ? 'All products' : 'Wishlist';
+        products.forEach((product) => {
+          const button = product.querySelector('.wishlist');
+          const saved = wishlistItems.includes(product.dataset.name);
+          button.classList.toggle('saved', saved);
+          button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 8.8c0 4.5-8.5 10-8.5 10s-8.5-5.5-8.5-10a4.6 4.6 0 0 1 8.5-2.4 4.6 4.6 0 0 1 8.5 2.4Z"></path></svg>';
+          button.setAttribute('aria-label', `${saved ? 'Remove' : 'Add'} ${product.querySelector('h3').textContent} ${saved ? 'from' : 'to'} wishlist`);
+          button.setAttribute('aria-pressed', String(saved));
+        });
+      }
+
+      function showToast(message) {
+        const toast = document.querySelector('#toast');
+        toast.textContent = message;
+        toast.classList.add('visible');
+        window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(() => toast.classList.remove('visible'), 2600);
+      }
+
+      function addToCart() {
+        cartItems += 1;
+        localStorage.setItem('sajilo-cart-count', cartItems);
+        cartCount.textContent = cartItems;
+      }
+
+      updateWishlistUi();
+
+      function updateProducts() {
+        const visible = products.filter((product) => {
+          const matchesCategory = activeCategory === 'all' || product.dataset.category === activeCategory;
+          const matchesSearch = product.dataset.name.includes(searchTerm) || product.textContent.toLowerCase().includes(searchTerm);
+          const matchesWishlist = !showingWishlist || wishlistItems.includes(product.dataset.name);
+          product.hidden = !matchesCategory || !matchesSearch || !matchesWishlist;
+          return !product.hidden;
+        });
+        const sorted = [...visible];
+        if (sortSelect.value === 'low') sorted.sort((a, b) => Number(a.dataset.price) - Number(b.dataset.price));
+        if (sortSelect.value === 'high') sorted.sort((a, b) => Number(b.dataset.price) - Number(a.dataset.price));
+        sorted.forEach((product) => productGrid.append(product));
+        resultsMessage.textContent = showingWishlist ? `${visible.length} saved product${visible.length === 1 ? '' : 's'}` : searchTerm || activeCategory !== 'all' ? `${visible.length} product${visible.length === 1 ? '' : 's'} found` : '';
+        emptyState.hidden = visible.length > 0;
+        emptyState.querySelector('h3').textContent = showingWishlist ? 'Your wishlist is waiting' : 'No products found';
+        emptyState.querySelector('p').textContent = showingWishlist ? 'Tap a heart on any product to save it here.' : 'Try another search or category.';
+      }
+
+      wishlistToggle.addEventListener('click', () => {
+        showingWishlist = !showingWishlist;
+        if (showingWishlist) {
+          activeCategory = 'all';
+          searchTerm = '';
+          searchInput.value = '';
+        }
+        updateWishlistUi();
+        updateProducts();
+        document.querySelector('#products').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      document.querySelector('#search-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        searchTerm = searchInput.value.trim().toLowerCase();
+        updateProducts();
+        document.querySelector('#products').scrollIntoView({ behavior: 'smooth' });
+      });
+      searchInput.addEventListener('input', () => {
+        showingWishlist = false;
+        updateWishlistUi();
+        searchTerm = searchInput.value.trim().toLowerCase();
+        updateProducts();
+      });
+      sortSelect.addEventListener('change', updateProducts);
+      categoryLinks.forEach((link) => link.addEventListener('click', (event) => {
+        event.preventDefault();
+        showingWishlist = false;
+        activeCategory = link.dataset.category;
+        updateWishlistUi();
+        document.querySelectorAll('.category-link').forEach((item) => item.classList.toggle('active', item === link));
+        updateProducts();
+        document.querySelector('#products').scrollIntoView({ behavior: 'smooth' });
+      }));
+      document.querySelectorAll('.category-card').forEach((card) => card.addEventListener('click', (event) => {
+        event.preventDefault();
+        showingWishlist = false;
+        activeCategory = card.dataset.category;
+        updateWishlistUi();
+        document.querySelectorAll('.category-link').forEach((item) => item.classList.toggle('active', item.dataset.category === activeCategory));
+        updateProducts();
+        document.querySelector('#products').scrollIntoView({ behavior: 'smooth' });
+      }));
+      document.querySelectorAll('.brand-deal, .daily-categories a, .daily-section .text-link, .hero-button').forEach((link) => link.addEventListener('click', (event) => {
+        event.preventDefault();
+        showingWishlist = false;
+        activeCategory = link.dataset.category;
+        searchTerm = '';
+        searchInput.value = '';
+        updateWishlistUi();
+        document.querySelectorAll('.category-link').forEach((item) => item.classList.toggle('active', item.dataset.category === activeCategory));
+        updateProducts();
+        document.querySelector('#products').scrollIntoView({ behavior: 'smooth' });
+      }));
+      products.forEach((product) => {
+        const addButton = product.querySelector('.add-button');
+        const buyButton = product.querySelector('.buy-button');
+        addButton.addEventListener('click', () => {
+          addToCart();
+          addButton.innerHTML = 'Added <span>✓</span>';
+          addButton.classList.add('added');
+          showToast(`${product.querySelector('h3').textContent} added to your cart.`);
+          window.setTimeout(() => { addButton.innerHTML = 'Add to cart <span>+</span>'; addButton.classList.remove('added'); }, 1300);
+        });
+        buyButton.addEventListener('click', () => {
+          document.querySelector('#checkout-product-name').textContent = product.querySelector('h3').textContent;
+          document.querySelector('#checkout-product-price').textContent = product.querySelector('.price-row strong').textContent;
+          checkoutDialog.showModal();
+        });
+      });
+      document.querySelectorAll('.wishlist').forEach((button) => button.addEventListener('click', () => {
+        const productName = button.closest('.product-card').dataset.name;
+        wishlistItems = wishlistItems.includes(productName) ? wishlistItems.filter((name) => name !== productName) : [...wishlistItems, productName];
+        localStorage.setItem('sajilo-wishlist', JSON.stringify(wishlistItems));
+        updateWishlistUi();
+        if (showingWishlist) updateProducts();
+        showToast(wishlistItems.includes(productName) ? 'Saved to your wishlist.' : 'Removed from your wishlist.');
+      }));
+      document.querySelector('#checkout-close').addEventListener('click', () => checkoutDialog.close());
+      checkoutDialog.addEventListener('click', (event) => { if (event.target === checkoutDialog) checkoutDialog.close(); });
+      checkoutForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const customerName = new FormData(checkoutForm).get('name');
+        addToCart();
+        checkoutDialog.close();
+        checkoutForm.reset();
+        showToast(`Thanks, ${customerName}! Your demo order is confirmed.`);
+      });
+      document.querySelector('#clear-filters').addEventListener('click', () => {
+        showingWishlist = false;
+        activeCategory = 'all';
+        searchTerm = '';
+        searchInput.value = '';
+        updateWishlistUi();
+        document.querySelectorAll('.category-link').forEach((item) => item.classList.toggle('active', item.dataset.category === 'all'));
+        updateProducts();
+      });
+      document.querySelector('#newsletter-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        document.querySelector('#newsletter-message').textContent = 'You’re on the list — see you in your inbox!';
+        event.currentTarget.reset();
+      });
+      let remaining = 8 * 60 * 60 + 24 * 60 + 36;
+      window.setInterval(() => {
+        remaining = remaining > 0 ? remaining - 1 : 8 * 60 * 60 + 24 * 60 + 36;
+        document.querySelector('#hours').textContent = String(Math.floor(remaining / 3600)).padStart(2, '0');
+        document.querySelector('#minutes').textContent = String(Math.floor((remaining % 3600) / 60)).padStart(2, '0');
+        document.querySelector('#seconds').textContent = String(remaining % 60).padStart(2, '0');
+      }, 1000);
+    </script>
+  </body>
+</html>
